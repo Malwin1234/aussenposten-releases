@@ -22,4 +22,4 @@ Am einfachsten installierst und aktualisierst du Außenposten über den [Appstor
 Im Spiel unter **Einstellungen → ☁️ Geräte-Sync** lässt sich der Spielstand über einen eigenen Sync-Server (Docker) zwischen Handy und PC abgleichen.
 
 ---
-Alle Rechte vorbehalten. Weitergabe der Installationsdateien nur mit Erlaubnis.
+Alle Rechte vorbehalten, siehe [LICENSE](LICENSE). Weitergabe der Installationsdateien nur mit Erlaubnis.
